@@ -88,7 +88,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@26e5b7d197ebf60545ee9667bcbace0be11ccaec # v1
+        uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38 # v1
         with:
           ruby-version: ${{ matrix.ruby }}
 
