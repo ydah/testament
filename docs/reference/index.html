@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reference Guide | testament-probe-ruby</title>
+  <meta name="description" content="Collect runtime evidence from Ruby tests with the probe gem and analyze it with the Testament CLI.">
+  <link rel="icon" href="../gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="../"><img src="../gem.svg" width="36" height="36" alt="">testament-probe-ruby</a>
+    <a href="https://github.com/ydah/testament">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main class="manual">
+  <aside><details open><summary>On this page</summary>
+<a href="#what-it-measures">What It Measures</a>
+<a href="#requirements">Requirements</a>
+<a href="#usage">Usage</a>
+<a href="#ruby-probe">Ruby Probe</a>
+</details></aside>
+  <article>
+    <h1>Reference Guide</h1>
+    <p>Examples and options from the <a href="https://github.com/ydah/testament#readme">testament-probe-ruby README on main</a>. Check the <a href="https://rubygems.org/gems/testament-probe-ruby">published version</a> for release availability.</p>
+<h2 id="what-it-measures">What It Measures</h2>
+<ul>
+<li>Adequacy signals such as assertion density, line/branch coverage, mutation
+score, checked coverage from trace evidence, and a separately identified
+static checked-coverage approximation.</li>
+<li>Redundancy signals from static similarity, assertion overlap, per-test
+coverage, and per-test mutation evidence.</li>
+<li>Maintainability signals from test-smell rules.</li>
+</ul>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>Rust 1.91, managed by
+<a href="https://github.com/ydah/testament/blob/main/rust-toolchain.toml">rust-toolchain.toml</a></li>
+<li>Ruby 3.1 or newer for the Ruby probe syntax/runtime checks</li>
+</ul>
+<h2 id="usage">Usage</h2>
+<pre><code class="language-sh">testament check
+testament report --format json spec/user_spec.rb
+testament explain adequacy.assertion_density
+testament explain --file spec/user_spec.rb
+testament check --no-rename-tracking
+</code></pre>
+<h2 id="ruby-probe">Ruby Probe</h2>
+<p>The Ruby probe can collect per-test coverage and trace evidence:</p>
+<pre><code class="language-ruby">require &quot;testament/probe&quot;
+</code></pre>
+<p>By default it writes <code>.testament/per-test-coverage.json</code> and
+<code>.testament/trace.json</code>. See
+<a href="https://github.com/ydah/testament/blob/main/probes/ruby/testament-probe-ruby/README.md">Ruby probe README</a>
+for probe-specific options.</p>
+  </article>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/testament-probe-ruby">RubyGems</a>
+  <a href="https://github.com/ydah/testament#readme">README</a>
+  <a href="https://github.com/ydah/testament/issues">Issues</a>
+</footer>
+</body>
+</html>

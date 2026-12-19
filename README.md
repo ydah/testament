@@ -1,26 +1,17 @@
-<div align="center">
-
-# testament
+<h1 align="center">
+  <a href="https://ydah.github.io/testament/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  testament-probe-ruby
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/testament-probe-ruby"><img src="https://img.shields.io/gem/v/testament-probe-ruby?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/testament-probe-ruby"><img src="https://img.shields.io/gem/dt/testament-probe-ruby?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="https://rubygems.org/gems/testament-probe-ruby"><img src="https://img.shields.io/badge/Ruby-3.1%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.1"></a>
   <a href="https://github.com/ydah/testament/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/testament/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/testament/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/testament/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://github.com/ydah/testament/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/testament/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
-  <a href="https://github.com/ydah/testament/issues"><img src="https://img.shields.io/github/issues/ydah/testament?style=flat-square&amp;label=issues" alt="Open issues"></a>
+  <a href="https://ydah.github.io/testament/">Website</a> · <a href="https://ydah.github.io/testament/reference/">Reference Guide</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
 </p>
-
-<p align="center">
-  <a href="#requirements">Requirements</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#development">Development</a> · <a href="#license">License</a>
-</p>
-
-</div>
 
 `testament` is a Rust CLI and library workspace for evaluating test quality
 guardrails from static test IR and optional dynamic evidence. The first
