@@ -15,7 +15,7 @@ description = "Prism-based Ruby test parser and IR lowering for testament"
 [dependencies]
 testament-adapter-api.workspace = true
 testament-core.workspace = true
-ruby-prism = "1.9.0"
+ruby-prism = "2.3.0"
 
 [lib]
 path = "src/lib.rs"
